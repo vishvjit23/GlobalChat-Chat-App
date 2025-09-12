@@ -4,6 +4,10 @@ import { protectRoute } from "../middleware/auth.middleware.js";
 
 const router = express.Router();
 
+router.get("/", async (req, res) => {
+  res.json("API is working");
+});
+
 router.post("/signup", signup);
 router.post("/login", login);
 router.post("/logout", logout);
